@@ -9,7 +9,7 @@
 window.CV_DATA = {
   "meta": {
     "siteUrl": "https://ramzibougdar.github.io/",
-    "updatedOn": "2026-10-17",
+    "updatedOn": "2026-12-14",
     "source": "Export LinkedIn",
     "shareImage": { "src": "assets/img/og-image.png", "alt": "Ramzi Bougdar", "width": 1200, "height": 630 }
   },
@@ -22,8 +22,8 @@ window.CV_DATA = {
     "location": "Antibes, Provence-Alpes-Côte d'Azur, France",
     "summary": [
       {
-        "en": "A full stack developer, I build applications with AI: agents, automation, content generation, document analysis, internal tools and AI integrated into e-commerce stores, with Claude.",
-        "fr": "Développeur full stack, je conçois des applications avec l'IA : agents, automatisation, génération de contenu, analyse de documents, outils internes et IA intégrée aux boutiques e-commerce, avec Claude."
+        "en": "A Full Stack developer, I build applications with AI: agents, automation, content generation, document analysis, internal tools and AI integrated into e-commerce stores, with Claude.",
+        "fr": "Développeur Full Stack, je conçois des applications avec l'IA : agents, automatisation, génération de contenu, analyse de documents, outils internes et IA intégrée aux boutiques e-commerce, avec Claude."
       },
       {
         "en": "I build on solid B2C and B2B e-commerce expertise with PrestaShop and Shopify: custom modules, integrations and connections to APIs, web services, data and logistics flows. Beyond code, I lead projects from end to end (analysis and estimation, technical and functional specifications, project management (delivery and client side), deployment) and I manage technical teams.",
@@ -32,8 +32,8 @@ window.CV_DATA = {
     ],
     "pdfSummary": [
       {
-        "en": "I connect two worlds: AI and e-commerce. A full stack developer, I build AI agents, automations and internal tools, and I integrate AI into stores on PrestaShop, Shopify and other platforms, for B2C and B2B alike.",
-        "fr": "Je relie deux mondes : l'IA et l'e-commerce. Développeur full stack, je conçois des agents IA, des automatisations et des outils internes, et j'intègre l'IA aux boutiques PrestaShop, Shopify et autres solutions, en B2C comme en B2B."
+        "en": "I connect two worlds: AI and e-commerce. A Full Stack developer, I build AI agents, automations and internal tools, and I integrate AI into stores on PrestaShop, Shopify and other platforms, for B2C and B2B alike.",
+        "fr": "Je relie deux mondes : l'IA et l'e-commerce. Développeur Full Stack, je conçois des agents IA, des automatisations et des outils internes, et j'intègre l'IA aux boutiques PrestaShop, Shopify et autres solutions, en B2C comme en B2B."
       }
     ],
     "strengths": [
@@ -89,7 +89,7 @@ window.CV_DATA = {
           "end": null,
           "pdfSummary": { "en": "AI applications (agents, automation, internal tools), AI integrated into online stores. B2C and B2B e-commerce with PrestaShop and Shopify.", "fr": "Applications avec l'IA (agents, automatisation, outils internes), IA intégrée aux boutiques. E-commerce B2C et B2B sous PrestaShop et Shopify." },
           "missions": [
-            { "en": "Building applications with AI: agents, automation, content generation, document analysis, internal tools", "fr": "Développement d'applications avec l'IA : agents, automatisation, génération de contenu, analyse de documents, outils internes" },
+            { "en": "Building applications with AI: agents, automation, internal tools", "fr": "Développement d'applications avec l'IA : agents, automatisation, outils internes" },
             { "en": "Integration of AI into e-commerce stores", "fr": "Intégration de l'IA dans des boutiques e-commerce" },
             { "en": "Design and development of B2C and B2B e-commerce solutions with PrestaShop and Shopify", "fr": "Conception et développement de solutions e-commerce B2C et B2B sous PrestaShop et Shopify" },
             { "en": "Writing detailed technical and functional architecture specifications for projects", "fr": "Rédaction des spécifications d'architectures technico-fonctionnelles détaillées des projets" },
@@ -104,7 +104,7 @@ window.CV_DATA = {
       "employer": "TIMKOD",
       "positions": [
         {
-          "title": { "en": "Senior Fullstack Developer", "fr": "Développeur Senior Fullstack" },
+          "title": { "en": "Senior Full Stack Developer", "fr": "Développeur Senior Full Stack" },
           "type": "employee",
           "start": "2020-04",
           "end": "2022-12",
@@ -128,8 +128,8 @@ window.CV_DATA = {
           "title": { "en": "E-commerce Expert", "fr": "Expert e-commerce" },
           "type": "mission",
           "via": "EVOLUTIVE GROUP",
-          "start": "2020-02",
-          "end": "2020-04",
+          "start": "2020-01",
+          "end": "2020-03",
           "description": { "en": "Architecture support for the redesign of the online store.", "fr": "Accompagnement architecture dans le cadre d'une refonte de la boutique en ligne." },
           "missions": []
         }
@@ -256,6 +256,6 @@ window.CV_DATA = {
   "pdf": {
     "file": { "en": "assets/CV-Ramzi-Bougdar-en.pdf", "fr": "assets/CV-Ramzi-Bougdar-fr.pdf" },
     "downloadName": { "en": "CV-Ramzi-Bougdar-en.pdf", "fr": "CV-Ramzi-Bougdar-fr.pdf" },
-    "generatedOn": "2026-10-17"
+    "generatedOn": "2026-12-14"
   }
 };

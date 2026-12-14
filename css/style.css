@@ -200,6 +200,8 @@ main { max-width: var(--max-width); margin: 0 auto; padding: var(--s-gutter) var
 }
 /* Screen: space under the hero, as wide as its inner spacing (print and PDF unchanged) */
 @media screen { .tile--hero { margin-bottom: calc(clamp(1.5rem, 1rem + 2vw, 2.5rem) - var(--s-gutter)); } }
+/* Screen: same space under the colored key-figure tiles, above About (print and PDF unchanged) */
+@media screen { .bento > .tile--about { margin-top: calc(clamp(1.5rem, 1rem + 2vw, 2.5rem) - var(--s-gutter)); } }
 .halos { position: absolute; inset: 0; z-index: -1; overflow: hidden; border-radius: inherit; }
 /* will-change: continuously animated elements (pointer, scroll), and only those */
 .halo { position: absolute; width: 60%; aspect-ratio: 1; border-radius: 50%; filter: blur(60px); will-change: transform; }
@@ -538,6 +540,7 @@ html:not(.js) .footer__links li:has([data-consent-open]) { display: none; }
     height: max-content; margin: auto 0;
   }
   .bento > .tile--languages { grid-column: span 4; }
+  @media screen { .bento > .tile--languages { margin-top: calc(clamp(1.5rem, 1rem + 2vw, 2.5rem) - var(--s-gutter)); } }   /* same row as About */
   /* Summary row: 4 equal tiles (experience, then strengths) */
   .bento .stat, .bento .stat--wide { grid-column: span 3; }
   .bento > .tile--about { grid-column: span 8; }

@@ -1,6 +1,6 @@
 # Ramzi Bougdar
 
-> AI Application Developer | PrestaShop & Shopify E-commerce Expert | Full Stack
+> Full Stack Developer, AI & E-commerce
 
 A Full Stack developer, I build applications with AI: agents, automation, content generation, document analysis, internal tools and AI integrated into e-commerce stores, with Claude.
 

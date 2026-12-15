@@ -16,8 +16,8 @@ window.CV_DATA = {
   "profile": {
     "name": "Ramzi Bougdar",
     "title": {
-      "en": "AI Application Developer | PrestaShop & Shopify E-commerce Expert | Full Stack",
-      "fr": "Développeur d'applications IA | Expert e-commerce PrestaShop & Shopify | Full Stack"
+      "en": "Full Stack Developer, AI & E-commerce",
+      "fr": "Développeur Full Stack IA & e-commerce"
     },
     "location": "Antibes, Provence-Alpes-Côte d'Azur, France",
     "summary": [

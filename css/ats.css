@@ -7,6 +7,9 @@
 
 @page { margin: 12mm 16mm; }
 
+/* ?ats&arial: Arial instead of Manrope (embedded as Type 3, read without spaces by some parsers) */
+html.ats-arial .ats, html.ats-arial .ats * { font-family: Arial, Helvetica, sans-serif !important; }
+
 html.ats .bar,
 html.ats .footer { display: none !important; }
 
@@ -14,6 +17,13 @@ html.ats .footer { display: none !important; }
 .ats h1 { margin: 0; font: 800 20pt/1.2 var(--f-text); letter-spacing: 0; }
 .ats p { margin: 0; }
 .ats__title { margin-top: 1mm !important; font-size: 11pt; font-weight: 700; }
+.ats__header { display: flex; justify-content: space-between; align-items: center; gap: 4mm; }
+/* Beside the photo, the title and the network links each stay on one line ("Full Stack" whole) */
+.ats__header .ats__title, .ats__links { white-space: nowrap; }
+.ats__header > div { min-width: 0; }
+.ats__header .ats__title { font-size: 10.5pt; }
+.ats__links { font-size: 8.5pt; }
+.ats__photo { flex: none; width: 20mm; height: 20mm; border-radius: 50%; object-fit: cover; }
 
 .ats h2 {
   margin: 5mm 0 2mm;

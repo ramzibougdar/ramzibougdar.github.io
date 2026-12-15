@@ -1,6 +1,6 @@
 # Ramzi Bougdar
 
-> Développeur d'applications IA | Expert e-commerce PrestaShop & Shopify | Full Stack
+> Développeur Full Stack IA & e-commerce
 
 Développeur Full Stack, je conçois des applications avec l'IA : agents, automatisation, génération de contenu, analyse de documents, outils internes et IA intégrée aux boutiques e-commerce, avec Claude.
 

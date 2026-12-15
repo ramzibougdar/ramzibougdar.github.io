@@ -32,7 +32,8 @@ scripts/          Maintenance scripts (minified bundles, pre-render, metadata, s
    ```
 
 3. Regenerate the PDFs by printing `en/index.html?pdf` and `fr/index.html?pdf`
-   (`?ats` for the plain ATS version) to `assets/` with headless Chrome.
+   (`?ats` for the plain ATS version, `?ats&arial` for the same version in Arial, saved as
+   `CV-Ramzi-Bougdar-ATS-arial-en.pdf` and `-fr.pdf`) to `assets/` with headless Chrome.
 4. Commit and push to `main`: GitHub Pages publishes the site.
 
 ## License

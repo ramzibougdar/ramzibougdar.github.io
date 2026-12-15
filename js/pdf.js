@@ -95,11 +95,23 @@ function renderAts(cv) {
       }));
     });
   };
+  // Header: name, title and contact details, with the portrait on the right (an image holds no
+  // text, so the reading order stays the same for parsers)
+  var photo = p.photo && p.photo.src ? create('img', {
+    className: 'ats__photo', src: window.CV_I18N.asset(p.photo.src), alt: p.photo.alt || p.name,
+    width: p.photo.width || 256, height: p.photo.height || 256
+  }) : null;
   var doc = create('article', { className: 'ats' }, [
-    create('h1', null, p.name),
-    create('p', { className: 'ats__title' }, p.title),
-    create('p', null, line([p.location, c.email, c.phone])),
-    create('p', null, line([short(c.linkedin), short(c.github), short(c.instagram), short(c.tiktok)])),
+    create('header', { className: 'ats__header' }, [
+      create('div', null, [
+        create('h1', null, p.name),
+        create('p', { className: 'ats__title' }, p.title),
+        create('p', null, p.location),
+        create('p', null, line([c.email, c.phone])),
+        create('p', { className: 'ats__links' }, line([short(c.linkedin), short(c.github), short(c.instagram), short(c.tiktok)]))
+      ]),
+      photo
+    ]),
     section(heading('about', ''), (p.pdfSummary || p.summary || []).map(function (s) { return create('p', null, text(s)); })),
     section(heading('skills', T.skills), create('ul', null, (cv.skills || []).map(function (g) {
       return create('li', null, [create('strong', null, g.category + colon), g.items.join(', ')]);

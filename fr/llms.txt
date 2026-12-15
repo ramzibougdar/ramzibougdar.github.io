@@ -70,7 +70,7 @@ Pour contacter Ramzi Bougdar, utilisez la section Contact du CV en ligne.
 ## CV
 
 - [CV en ligne (français)](https://ramzibougdar.github.io/fr/)
-- [CV en PDF (français)](https://ramzibougdar.github.io/assets/CV-Ramzi-Bougdar-fr.pdf)
+- [CV en PDF (français)](https://ramzibougdar.github.io/assets/CV-Ramzi-Bougdar-ATS-arial-fr.pdf)
 
 ## Profils
 

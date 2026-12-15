@@ -254,7 +254,7 @@ window.CV_DATA = {
     }
   ],
   "pdf": {
-    "file": { "en": "assets/CV-Ramzi-Bougdar-en.pdf", "fr": "assets/CV-Ramzi-Bougdar-fr.pdf" },
+    "file": { "en": "assets/CV-Ramzi-Bougdar-ATS-arial-en.pdf", "fr": "assets/CV-Ramzi-Bougdar-ATS-arial-fr.pdf" },
     "downloadName": { "en": "CV-Ramzi-Bougdar-en.pdf", "fr": "CV-Ramzi-Bougdar-fr.pdf" },
     "generatedOn": "2026-12-14"
   }

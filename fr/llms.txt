@@ -1,8 +1,8 @@
 # Ramzi Bougdar
 
-> Développeur d'applications IA | Expert e-commerce PrestaShop & Shopify | Full Stack
+> Développeur Full Stack IA & e-commerce
 
-Développeur full stack, je conçois des applications avec l'IA : agents, automatisation, génération de contenu, analyse de documents, outils internes et IA intégrée aux boutiques e-commerce, avec Claude.
+Développeur Full Stack, je conçois des applications avec l'IA : agents, automatisation, génération de contenu, analyse de documents, outils internes et IA intégrée aux boutiques e-commerce, avec Claude.
 
 Je m'appuie sur une solide expertise e-commerce B2C et B2B sur PrestaShop et Shopify : modules sur mesure, intégrations et connexions aux APIs, webservices, flux de données et logistiques. Au-delà du code, je pilote les projets de bout en bout (analyse et estimation, spécifications technico-fonctionnelles, gestion de projet MOE / AMOA, déploiement) et j'encadre les équipes techniques.
 
@@ -12,14 +12,14 @@ Je m'appuie sur une solide expertise e-commerce B2C et B2B sur PrestaShop et Sho
 **Expérience professionnelle**
 
 - Datalinx — Développeur Full Stack, février 2023 – aujourd'hui
-  - Développement d'applications avec l'IA : agents, automatisation, génération de contenu, analyse de documents, outils internes
+  - Développement d'applications avec l'IA : agents, automatisation, outils internes
   - Intégration de l'IA dans des boutiques e-commerce
   - Conception et développement de solutions e-commerce B2C et B2B sous PrestaShop et Shopify
   - Rédaction des spécifications d'architectures technico-fonctionnelles détaillées des projets
   - Gestion de projet MOE / AMOA : analyse et estimation, suivi de l'avancement, validation des livrables, déploiement
   - Coordination des équipes techniques, encadrement et management technique
   - Développement front-end et back-end, maintenance de sites e-commerce
-- TIMKOD — Développeur Senior Fullstack, avril 2020 – décembre 2022
+- TIMKOD — Développeur Senior Full Stack, avril 2020 – décembre 2022
   - Analyse des spécifications fonctionnelles et techniques, définition de l'architecture et choix des technologies
   - Découpage des tâches, estimation et planification dans un contexte agile
   - Gestion de projet MOE / AMOA, encadrement et management technique
@@ -44,7 +44,7 @@ Je m'appuie sur une solide expertise e-commerce B2C et B2B sur PrestaShop et Sho
 
 **Missions chez des clients**
 
-- Parrot — Expert e-commerce (mission pour EVOLUTIVE GROUP), février 2020 – avril 2020 : Accompagnement architecture dans le cadre d'une refonte de la boutique en ligne.
+- Parrot — Expert e-commerce (mission pour EVOLUTIVE GROUP), janvier 2020 – mars 2020 : Accompagnement architecture dans le cadre d'une refonte de la boutique en ligne.
 - Kisio Digital — Expert e-commerce (mission pour EVOLUTIVE GROUP), mars 2019 – juin 2019 : Conception et développement d'API PrestaShop / applications tierces pour les transports urbains.
 
 **Formation**
@@ -70,7 +70,7 @@ Pour contacter Ramzi Bougdar, utilisez la section Contact du CV en ligne.
 ## CV
 
 - [CV en ligne (français)](https://ramzibougdar.github.io/fr/)
-- [CV en PDF (français)](https://ramzibougdar.github.io/assets/CV-Ramzi-Bougdar-fr.pdf)
+- [CV en PDF (français)](https://ramzibougdar.github.io/assets/CV-Ramzi-Bougdar-ATS-arial-fr.pdf)
 
 ## Profils
 

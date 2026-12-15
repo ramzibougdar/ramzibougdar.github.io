@@ -37,6 +37,8 @@ var PRERENDER_MODE = /[?&]prerender\b/.test(window.location.search);
 // print sheet used by a visitor's Ctrl+P is turned off.
 if (ATS_MODE) {
   document.documentElement.classList.add('ats');
+  // ?ats&arial: same ATS PDF set in Arial (TrueType), whose spaces every text extractor reads
+  if (/[?&]arial\b/.test(window.location.search)) document.documentElement.classList.add('ats-arial');
   document.querySelectorAll('link[rel="stylesheet"][href$="pdf.css"]').forEach(function (l) { l.media = 'not all'; });
   document.head.appendChild(create('link', { rel: 'stylesheet', href: window.CV_I18N.asset('css/ats.css'), media: 'print' }));
 } else if (PDF_MODE) {
